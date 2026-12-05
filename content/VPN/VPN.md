@@ -1,10 +1,9 @@
 ---
-pin: false
-date: 2026-09-02 12:45
+publish: true
+created: 2026-09-02 12:45
+modified: 2026-12-05T12:35:15.560Z
 tags:
   - впн
-Parent:
-  - "[[index]]"
 ---
 
 ## Клиенты
